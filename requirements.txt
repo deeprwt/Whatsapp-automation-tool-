@@ -1,0 +1,8 @@
+# Python dependencies for invoice generation scripts
+docxtpl>=0.18.0
+python-docx>=1.1.0
+num2words>=0.5.14
+python-dotenv>=1.0.0
+
+# Windows PDF conversion (optional — not needed if using LibreOffice)
+# docx2pdf>=0.10

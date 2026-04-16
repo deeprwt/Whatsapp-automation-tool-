@@ -1,0 +1,48 @@
+{
+  // OpenClaw configuration for WhatsApp Invoice Agent
+  "agent": {
+    "model": "ollama/llama3.2",
+    "maxTokens": 1024
+  },
+
+  // WhatsApp channel — pair by scanning QR code on first run
+  "channels": {
+    "whatsapp": {
+      "enabled": true
+    }
+  },
+
+  // Skills directory
+  "skills": {
+    "directory": "./skills"
+  },
+
+  // Workspace
+  "agents": {
+    "defaults": {
+      "workspace": "."
+    }
+  },
+
+  // Shell access for running Python scripts
+  "tools": {
+    "shell": {
+      "enabled": true,
+      "allowedCommands": [
+        "python",
+        "python3",
+        "pip",
+        "cat",
+        "mkdir"
+      ]
+    },
+    "fileAccess": {
+      "enabled": true,
+      "allowedPaths": [
+        "./output",
+        "./templates",
+        "./scripts"
+      ]
+    }
+  }
+}
