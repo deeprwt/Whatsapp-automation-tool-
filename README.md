@@ -142,3 +142,4 @@ Send a WhatsApp message to the connected number:
 | PDF conversion | docx2pdf (Windows) / LibreOffice (Linux) |
 | Email | SMTP |
 "# Whatsapp-automation-tool-" 
+"# Whatsapp-automation-tool-" 
